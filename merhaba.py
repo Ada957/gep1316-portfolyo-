@@ -4,8 +4,15 @@ from datetime import datetime
 ad = input("Adınızı giriniz: ")
 dogum_yili = int(input("Doğum yılınızı giriniz: "))
 
-# Yaşı hesapla
+# Güncel yılı öğren
 guncel_yil = datetime.now().year
+
+# Doğum yılı kontrolü
+if dogum_yili > guncel_yil:
+    print("Hata: Doğum yılı gelecekte olamaz!")
+    exit()
+
+# Yaşı hesapla
 yas = guncel_yil - dogum_yili
 
 # Sonuçları göster
